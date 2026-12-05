@@ -5,21 +5,21 @@ class Runwisp < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/runwisp/runwisp/releases/download/v1.11.0/runwisp-darwin-arm64.tar.gz"
-      sha256 "db50b8b2399b73d349153e0c8e6bae59dd9362b6632e95b0771653e136fbc480"
+      url "https://github.com/runwisp/runwisp/releases/download/v1.12.0/runwisp-darwin-arm64.tar.gz"
+      sha256 "6879679eecac2ec3e803bc1c6cc24ef9825760148deb1b3098633d8c200648c1"
     else
-      url "https://github.com/runwisp/runwisp/releases/download/v1.11.0/runwisp-darwin-x64.tar.gz"
-      sha256 "519cee89ff362df4dd3b0658b5087aa7804db7aab56d333a452fb6196a9af67f"
+      url "https://github.com/runwisp/runwisp/releases/download/v1.12.0/runwisp-darwin-x64.tar.gz"
+      sha256 "355aaa0be3b569d6854996e8f4ac9822616e7dd7625821273945661a72f9befa"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/runwisp/runwisp/releases/download/v1.11.0/runwisp-linux-arm64.tar.gz"
-      sha256 "7b1bf5cd7713f8535cc5928cb176ba059d4dc69a643b46bd3c48bb01e6045277"
+      url "https://github.com/runwisp/runwisp/releases/download/v1.12.0/runwisp-linux-arm64.tar.gz"
+      sha256 "360b806a0e54211774fa13834fefe0ae8d2626c88c88c3e123ead7cbdedfd0f7"
     else
-      url "https://github.com/runwisp/runwisp/releases/download/v1.11.0/runwisp-linux-x64.tar.gz"
-      sha256 "3acf99a4592d2a66ffde0c295be8190e5ca40ce485d76a20fb12d47229327b95"
+      url "https://github.com/runwisp/runwisp/releases/download/v1.12.0/runwisp-linux-x64.tar.gz"
+      sha256 "827d10e71466b28ad935a166a4ce5716cc9001b989d7ec8923185f4e1155b7d5"
     end
   end
 
